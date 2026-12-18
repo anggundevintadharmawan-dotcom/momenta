@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "momenTA – Event Organizer Yogyakarta",
+  "short_name": "momenTA",
+  "description": "Wujudkan acara berkesan di Yogyakarta tanpa drama & biaya tak terduga. Hitung estimasi budget & konsultasi gratis.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F9FA",
+  "theme_color": "#101D2C",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
